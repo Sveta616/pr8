@@ -1,0 +1,20 @@
+{
+  "Name": "\u043E\u043D\u043D",
+  "LastName": "\u043D\u043E\u0435",
+  "MiddleName": "\u0433\u043E\u043D\u0435\u043E",
+  "Birthday": "0001-01-14T00:00:00",
+  "LastAppointment": "0001-01-01T00:00:00",
+  "PhoneNumber": "444",
+  "AppointmentStories": [
+    {
+      "Date": "2025-10-24T21:57:50.760146+05:00",
+      "DoctorId": 85235,
+      "Diagnosis": "\u0449",
+      "Recommendations": "\u0449"
+    }
+  ],
+  "LastDoctor": 0,
+  "Diagnosis": "",
+  "Recomendations": "",
+  "Id": 5509371
+}
